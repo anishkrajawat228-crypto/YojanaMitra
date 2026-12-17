@@ -1,0 +1,18 @@
+{"schemes": [
+ {"name": "PM-USP Central Sector Scholarship",
+  "benefit": "Rs 12,000 a year for the first 3 years of college",
+  "apply": "scholarships.gov.in",
+  "occupation": ["student"], "max_income": 450000, "min_class12": {"MP Board": 60, "CBSE / ICSE": 60, "Other board": 60},
+  "note": "You must be above your board's 80th percentile. This is not the same as 80%, so check your board's cut-off."},
+ {"name": "MP Medhavi Vidyarthi Yojana",
+  "benefit": "Help with college fees for eligible courses",
+  "apply": "medhavikalyan.mp.gov.in",
+  "states": ["Madhya Pradesh"], "occupation": ["student"], "max_income": 800000,
+  "min_class12": {"MP Board": 70, "CBSE / ICSE": 85},
+  "note": "Needs admission to an eligible course. Sources differ on the income limit (6 or 8 lakh), so confirm it."},
+ {"name": "Indira Gandhi National Disability Pension",
+  "benefit": "Monthly pension",
+  "apply": "Gram panchayat, ward office or your state social justice office",
+  "min_age": 18, "max_age": 79, "bpl": true, "disability": true,
+  "note": "Needs a certificate of severe disability (usually 80% or more)."}
+]}

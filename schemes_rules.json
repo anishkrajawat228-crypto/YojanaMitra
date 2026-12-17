@@ -1,0 +1,11 @@
+{
+  "_note": "Simplified demo rules for learning. Always verify on official websites.",
+  "schemes": [
+    {"name": "PM-KISAN", "occupation": ["farmer"], "benefit": "Rs 6,000 per year in 3 instalments", "apply": "pmkisan.gov.in"},
+    {"name": "Atal Pension Yojana", "min_age": 18, "max_age": 40, "benefit": "Guaranteed monthly pension after age 60", "apply": "Your bank or post office"},
+    {"name": "Sukanya Samriddhi Yojana", "gender": ["female"], "max_age": 10, "benefit": "High-interest savings account for a girl child", "apply": "Post office or authorised banks"},
+    {"name": "Post Matric Scholarship (SC)", "category": ["sc"], "occupation": ["student"], "max_income": 250000, "benefit": "Scholarship for post-matric studies", "apply": "scholarships.gov.in"},
+    {"name": "PM Ujjwala Yojana", "gender": ["female"], "max_income": 100000, "benefit": "Free LPG connection", "apply": "pmuy.gov.in"},
+    {"name": "Indira Gandhi National Old Age Pension", "min_age": 60, "max_income": 100000, "benefit": "Monthly pension for senior citizens below poverty line", "apply": "Local panchayat or social welfare office"}
+  ]
+}
